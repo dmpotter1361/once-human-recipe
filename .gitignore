@@ -21,3 +21,6 @@ Thumbs.db
 # Embedded/Backup repositories
 OnceHuman-Recipe/
 
+
+# Claude Code personal/local settings (machine-specific, e.g. local LLM endpoint)
+.claude/settings.local.json
